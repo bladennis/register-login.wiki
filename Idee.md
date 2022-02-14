@@ -1,1 +1,0 @@
-Mijn matchingsapp is voor studenten die op zoek zijn naar een studentenhuis en omgekeerd. 
