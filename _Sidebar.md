@@ -1,2 +1,2 @@
 ## Concept
-[Ideas & Concept](https://github.com/DennisHvA/Blok-tech/wiki/Idee)
+* [Ideas & Concept](https://github.com/DennisHvA/Blok-tech/wiki/Idee)
