@@ -1,0 +1,1 @@
+Een matchingsapp voor studenten en studentenhuizen om met elkaar in contact te kunnen komen
