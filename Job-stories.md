@@ -1,0 +1,2 @@
+- Wanneer ik ga zoeken naar een kamer, wil ik net als bij dating apps snel aangeven of ik in contact wil komen of dat ik geen interesse heb, zodat ik snel verder kan
+- Wanneer ik een interessant profiel zie, wil ik met deze persoon in contact komen, zodat ik een geschikt iemand vind
