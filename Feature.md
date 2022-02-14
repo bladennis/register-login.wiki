@@ -1,4 +1,0 @@
-# Feature
-
-- Voorkeuren
-- Like
