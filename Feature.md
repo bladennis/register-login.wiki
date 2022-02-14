@@ -1,1 +1,4 @@
-Tinder zoekfunctie
+# Feature
+
+- Voorkeuren
+- Like
