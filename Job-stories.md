@@ -1,2 +1,3 @@
-- Wanneer ik ga zoeken naar een kamer, wil ik net als bij dating apps snel aangeven of ik in contact wil komen of dat ik geen interesse heb, zodat ik snel verder kan
-- Wanneer ik een interessant profiel zie, wil ik met deze persoon in contact komen, zodat ik een geschikt iemand vind
+- Voordat ik de app ga gebruiken, wil ik een account aan kunnen maken, zodat alleen ik toegang heb tot wat ik invul.
+- Wanneer ik een account heb aangemaakt, wil ik met de gegevens kunnen inloggen, zodat ik in de app kan komen.
+- Als mijn telefoon leeg is, wil op desktop kunnen inloggen, zodat niet alleen op mijn telefoon toegang heb. 
