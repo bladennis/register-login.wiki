@@ -1,0 +1,1 @@
+!(https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.reddit.com%2Fr%2FProgrammerHumor%2Fcomments%2Fgd92l6%2Fvisual_studio_code%2F&psig=AOvVaw3ZC_HIfTZra-W3eAip-CbJ&ust=1646418581460000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCNCl27LJqvYCFQAAAAAdAAAAABAV)
