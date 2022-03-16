@@ -10,7 +10,9 @@
 * [Text editor](https://github.com/DennisHvA/Blok-tech/wiki/Text-editor)
 * [Command line](https://github.com/DennisHvA/Blok-tech/wiki/Command-line)
 * [Coding standards](https://github.com/DennisHvA/Blok-tech/wiki/Coding-standards)
-* [Linters](https://github.com/DennisHvA/Blok-tech/wiki/Deployment)
+* [Linters](https://github.com/DennisHvA/Blok-tech/wiki/Linters)
+* [Deployment] 
+
 
 ## Server-side
 * [Templating enginge](https://github.com/DennisHvA/Blok-tech/wiki/Templating-engine)
