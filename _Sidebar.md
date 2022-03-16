@@ -23,6 +23,4 @@
 * [Components](https://github.com/DennisHvA/Blok-tech/wiki/Components)
 
 ## Meta
-* [Feedback](https://github.com/DennisHvA/Blok-tech/wiki/Feedback)
-* [Progress](https://github.com/DennisHvA/Blok-tech/wiki/Progress)
 * [Resources](https://github.com/DennisHvA/Blok-tech/wiki/Recources)
