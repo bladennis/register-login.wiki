@@ -11,7 +11,7 @@
 * [Command line](https://github.com/DennisHvA/Blok-tech/wiki/Command-line)
 * [Coding standards](https://github.com/DennisHvA/Blok-tech/wiki/Coding-standards)
 * [Linters](https://github.com/DennisHvA/Blok-tech/wiki/Linters)
-* [Deployment] 
+* [Deployment](https://github.com/DennisHvA/Blok-tech/wiki/Deployment)
 
 
 ## Server-side
