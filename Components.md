@@ -2,7 +2,6 @@ De component die ik heb gemaakt voor de matchingsapp is het inloggen en registre
 
 HTML
 Voor de l
-
 ```
 Git clone https://github.com/dennishva/blok-tech
 ```
