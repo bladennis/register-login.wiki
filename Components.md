@@ -1,6 +1,6 @@
 De component die ik heb gemaakt voor de matchingsapp is het inloggen en registreren. Aan de server side wordt de data in de database verstuurd en gelezen. De client side moet ervoor zorgen dat de gegevens op een goede manier manier worden verstuurd. Hiervoor moet de gebruiker geholpen worden. 
 
-HTML (Handlebars)
+## HTML (Handlebars)
 Ik maak gebruik van Handlebars voor de verschillende pagina's. Ik heb een main layout aangemaakt waar de styling, fonts en script worden ingeladen zodat ik dat niet op elke pagina hoef te doen. 
 
 Om de inlog en registreer pagina te maken maak ik gebruik een form tag met de de actie die zegt naar welke pagina de gebruiker gaat, een post methode om de data te versturen en een id om de form later te kunnen selecteren. Ik gebruik een legend voor de titel van de form. Boven de invoervelden staat een label voor wat er ingevuld moet worden. De gebruiker zet de data in een input tag. De input heeft een type, bijvoorbeeld password en dan laat hij de data zien in bolletjes. Er is een ID om later het element in JavaScript te selecter, een name die nodig is om de data goed in de database te zetten en als laatst een placeholder met een hint in het invoerveld wat je moet typen. Elk label met een input heeft ook een p tag waar feedback komt te staan als er iets fout gaat. En als laatste is er een input type submit om data te versturen / op te halen.
@@ -20,7 +20,7 @@ Een stukje code die de structuur van de html laat zien:
 </form>
 ```
 
-Styling (CSS / SASS)
+## Styling (CSS / SASS)
 Mijn matching app heeft niet veel styling omdat het 2 forms zijn met dezelfde styling. Ik heb sass geïnstalleerd en daarmee geëxperimenteerd maar ik heb het uiteindelijk weggehaald omdat ik voor mijn feature nog niet de meerwaarde ervan zie. Ik gebruik nu weinig styling die ik nu over elke pagina gebruik dus lijkt het mij niet nodig. Voor het team project zal ik dit zoizo wel gaan gebruiken, omdat ik dan dan echt de styling kan opdelen. 
 
 Om de formulieren te styling heb ik vooral kleuren gebruikt. Ik heb variabelen gebruikt waarmee ik makkelijk alle kleuren kan veranderen voor als ik een ander kleur thema voor mijn site wil.
@@ -39,7 +39,7 @@ Variabelen setup:
 }
 ```
 
-Javascript (Progressive Enhancement / API)
+## Javascript (Progressive Enhancement / API)
 Met als laatst Javascript zorg ik voor Progressive Enhancement. De de HTML heb ik de structuur van de form bepaald, met CSS is deze gestyled en door JavaScript gebruiksvriendelijk. Met JavaScript pak ik de invoervelden en de p tag voor de feedback. Hiermee ga ik feedback aan de gebruiker geven als de hij/zij op de knop submit klikt. Bij elk veld moet je data hebben ingevuld om het formulier te versturen. Als er iets fout gaat wordt er tekst in de p tag gezet die de gebruiker feedback geeft over het formulier ingevuld moet worden.
 
 Feedback voorbeeld.
