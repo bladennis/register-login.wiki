@@ -57,7 +57,7 @@ form.addEventListener('submit', (e) => {
 });
 ```
 
-Ik vond het lastig wat voor api ik moest gaan gebruiken voor mijn feature. Uiteindelijk kwam ik op het idee op een api van het huidige weer te gaan gebruiken. Op de achtergrond heb ik een afbeelding met een gradient daarover, en het idee was om de gradient kleur te laten veranderen aan de hand van wat er in "main" staat. Als er bijvoorbeeld sunny staat moet de achtergrond geler worden. Ik maak gebruik van de locatie Amsterdam, omdat te voorkomen dat mensen hun locatie hebben uitstaan.
+Ik vond het lastig wat voor api ik moest gaan gebruiken voor mijn feature. Uiteindelijk kwam ik op het idee op een api van het huidige weer te gaan gebruiken. Op de achtergrond heb ik een afbeelding met een gradient daarover, en het idee was om de gradient kleur te laten veranderen aan de hand van wat er in " weather > main" staat. Als er bijvoorbeeld sunny staat moet de achtergrond geler worden. Ik maak gebruik van de locatie Amsterdam, omdat te voorkomen dat mensen hun locatie hebben uitstaan.
 
 de api:
 https://openweathermap.org/api
