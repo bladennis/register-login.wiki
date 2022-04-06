@@ -2,8 +2,8 @@ Het is handig dat je code ergens naartoe kan sturen om het met andere te delen. 
 
 Meest gebruikt:
 * `git init` en git clone om een repository op je laptop of pc te zetten.
-* git add om bestanden die zijn veranderd toe te voegen om die te gaan pushen.
-* git commit -m " ... " om een bericht mee te geven aan de bestanden die je wil pushen.
-* git push om de bestanden naar github te pushen.
+* `git add` om bestanden die zijn veranderd toe te voegen om die te gaan pushen.
+* `git commit -m " ... "` om een bericht mee te geven aan de bestanden die je wil pushen.
+* `git push` om de bestanden naar github te pushen.
 
 ![0*cesFJY5JFpI0Rl4v](https://user-images.githubusercontent.com/94405795/156634919-1f45ba95-b82f-4c04-bc8a-1c16970a2c70.jpg)
