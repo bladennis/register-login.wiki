@@ -7,6 +7,8 @@ Inspringingen. Iets wat ik nog veel deed is niet kijken naar spaties/tabs om zo 
 Zo min mogelijk regels schrijven
 Omdat ik nog niet ervaring heb met coderen schrijf ik bijvoorbeeld functies best ver uit. Dit zou korter kunnen en daar hoop ik wat beter in te worden. Het is handig voor mijzelf als ik dingen moet veranderen, maar ook anderen als die mijn code willen bekijken. 
 
+[Bronnen](https://github.com/DennisHvA/Blok-tech/wiki/Recources)
+
 Inspiratie
 [https://github.com/cxpartners/coding-standards](https://github.com/cxpartners/coding-standards)
 [https://www.o3world.com/news/front-end-development-standards-and-best-practices/](https://www.o3world.com/news/front-end-development-standards-and-best-practices/)
