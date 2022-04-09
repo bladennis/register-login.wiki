@@ -17,5 +17,3 @@ Ik had een tutorial gevonden over het deployen op Heroku en die was heel duideli
 [https://devcenter.heroku.com](https://devcenter.heroku.com)
 [https://www.digitalocean.com](https://www.digitalocean.com)
 [https://www.youtube.com/watch?v=r2S89Hm1Uq0&list=WL&index=337&t=417s](https://www.youtube.com/watch?v=r2S89Hm1Uq0&list=WL&index=337&t=417s)
-
-![heroku](https://user-images.githubusercontent.com/94405795/162590728-cf6c6415-d23e-4ce9-8b61-a18a0ce6cccc.svg)
