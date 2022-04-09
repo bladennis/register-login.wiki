@@ -5,6 +5,11 @@ Bronnen die ik heb gebruikt naast de bronnen uit de lessen of die op de vak gith
 * [https://marketplace.visualstudio.com/items?itemName=bierner.emojisense](https://marketplace.visualstudio.com/items?itemName=bierner.emojisense)
 * [https://medium.com/geekculture/fun-extensions-for-vs-code-7784adec6dad](https://medium.com/geekculture/fun-extensions-for-vs-code-7784adec6dad)
 
+### Coding Standards
+* [https://github.com/cxpartners/coding-standards](https://github.com/cxpartners/coding-standards)
+* [https://www.o3world.com/news/front-end-development-standards-and-best-practices/](https://www.o3world.com/news/front-end-development-standards-and-best-practices/)
+* [https://isobar-us.github.io/code-standards/](https://isobar-us.github.io/code-standards/)
+
 ### Linters
 * [https://github.com/wesbos/eslint-config-wesbos](https://github.com/wesbos/eslint-config-wesbos)
 
