@@ -1,5 +1,8 @@
 Bronnen die ik heb gebruikt naast de bronnen uit de lessen of die op de vak githubs staan:
 
+### Text Editor
+* [https://marketplace.visualstudio.com/items?itemName=kamikillerto.vscode-colorize](https://marketplace.visualstudio.com/items?itemName=kamikillerto.vscode-colorize)
+
 ### Linters
 * [https://github.com/wesbos/eslint-config-wesbos](https://github.com/wesbos/eslint-config-wesbos)
 
