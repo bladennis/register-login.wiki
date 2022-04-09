@@ -63,3 +63,5 @@ de api:
 https://openweathermap.org/api
 
 <img width="1552" alt="Schermafbeelding 2022-03-18 om 17 49 46" src="https://user-images.githubusercontent.com/94405795/159186183-ac8d3b81-cfb0-4092-9227-2a37dc08044e.png">
+
+[Bronnen](https://github.com/DennisHvA/Blok-tech/wiki/Recources)
