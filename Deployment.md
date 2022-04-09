@@ -12,4 +12,6 @@ Ik gebruik Heroku voor het deployen van mijn site. Ik heb hiervoor gekozen omdat
 
 Ik had een tutorial gevonden over het deployen op Heroku en die was heel duidelijk en werkte eigenlijk wel meteen met wat ik toen had.
 
+[Bronnen](https://github.com/DennisHvA/Blok-tech/wiki/Recources)
+
 ![heroku](https://user-images.githubusercontent.com/94405795/162590728-cf6c6415-d23e-4ce9-8b61-a18a0ce6cccc.svg)
