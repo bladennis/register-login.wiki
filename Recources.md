@@ -2,6 +2,8 @@ Bronnen die ik heb gebruikt naast de bronnen uit de lessen of die op de vak gith
 
 ### Text Editor
 * [https://marketplace.visualstudio.com/items?itemName=kamikillerto.vscode-colorize](https://marketplace.visualstudio.com/items?itemName=kamikillerto.vscode-colorize)
+* [https://marketplace.visualstudio.com/items?itemName=bierner.emojisense](https://marketplace.visualstudio.com/items?itemName=bierner.emojisense)
+* [https://medium.com/geekculture/fun-extensions-for-vs-code-7784adec6dad](https://medium.com/geekculture/fun-extensions-for-vs-code-7784adec6dad)
 
 ### Linters
 * [https://github.com/wesbos/eslint-config-wesbos](https://github.com/wesbos/eslint-config-wesbos)
