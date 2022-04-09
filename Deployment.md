@@ -4,14 +4,6 @@ Het is een Nederlandse hosting service waar ik zelf al een domeinnaam heb gekoch
 ## Heroku
 Heroku werd door verschillende docenten geadviseerd om te gebruiken, omdat het eerdere jaren goed werkte. Het werkt erg eenvoudig en heeft een snelle app-implementatie. Ook ondersteunt het verschillende programmeertalen. 
 
-## BlueOcean
-De interface van BlueOcean ziet er erg simpel uit en is goed te begrijpen. Je kan backups maken en ze supporten verschillende open source talen. Mindere prestaties in vergelijking tot Heroku. 
-
-### Conclusie
-Ik gebruik Heroku voor het deployen van mijn site. Ik heb hiervoor gekozen omdat het geadviseerd werd, op internet werd aangeraden en omdat ik het vaak voorbij zag komen in combinatie met node en mongodb
-
-Ik had een tutorial gevonden over het deployen op Heroku en die was heel duidelijk en werkte eigenlijk wel meteen met wat ik toen had.
-
 [https://www.antagonist.nl](https://www.antagonist.nl)
 [https://www.websiteplanet.com/nl/web-hosting/](https://www.websiteplanet.com/nl/web-hosting/)
 [https://devcenter.heroku.com](https://devcenter.heroku.com)
