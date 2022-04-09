@@ -26,3 +26,5 @@ Bronnen die ik heb gebruikt naast de bronnen uit de lessen of die op de vak gith
 
 ### Overig
 * [https://github.com/Steinberg99/post-mongodb-example](https://github.com/Steinberg99/post-mongodb-example)
+
+En natuurlijk de docenten, klasgenoten en studentassitenten ✊
