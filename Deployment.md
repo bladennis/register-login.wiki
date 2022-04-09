@@ -11,3 +11,9 @@ De interface van BlueOcean ziet er erg simpel uit en is goed te begrijpen. Je ka
 Ik gebruik Heroku voor het deployen van mijn site. Ik heb hiervoor gekozen omdat het geadviseerd werd, op internet werd aangeraden en omdat ik het vaak voorbij zag komen in combinatie met node en mongodb
 
 Ik had een tutorial gevonden over het deployen op Heroku en die was heel duidelijk en werkte eigenlijk wel meteen met wat ik toen had.
+
+[https://www.antagonist.nl](https://www.antagonist.nl)
+[https://www.websiteplanet.com/nl/web-hosting/](https://www.websiteplanet.com/nl/web-hosting/)
+[https://devcenter.heroku.com](https://devcenter.heroku.com)
+[https://www.digitalocean.com](https://www.digitalocean.com)
+[https://www.youtube.com/watch?v=r2S89Hm1Uq0&list=WL&index=337&t=417s](https://www.youtube.com/watch?v=r2S89Hm1Uq0&list=WL&index=337&t=417s)
