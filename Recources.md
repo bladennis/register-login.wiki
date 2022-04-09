@@ -1,4 +1,5 @@
-Bronnen die ik heb gebruikt naast de bronnen uit de lessen of die op de vak githubs staan:
+## Bronnenlijst
+(naast de bronnen van de vakken)
 
 ### Text Editor
 * [https://marketplace.visualstudio.com/items?itemName=kamikillerto.vscode-colorize](https://marketplace.visualstudio.com/items?itemName=kamikillerto.vscode-colorize)
