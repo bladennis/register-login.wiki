@@ -26,6 +26,11 @@
 * [https://www.youtube.com/watch?v=r2S89Hm1Uq0&list=WL&index=337&t=417s](https://www.youtube.com/watch?v=r2S89Hm1Uq0&list=WL&index=337&t=417s)
 * [https://devcenter.heroku.com/articles/config-vars](https://devcenter.heroku.com/articles/config-vars)
 
+### Templating engine
+* [https://handlebarsjs.com](https://handlebarsjs.com)
+* [https://ejs.co](https://ejs.co)
+* [https://pugjs.org/api/getting-started.html](https://pugjs.org/api/getting-started.html)
+
 ### Database
 * [https://docs.mongodb.com/?_ga=2.43257445.1745783231.1647187435-1508998969.1646509159](https://docs.mongodb.com/?_ga=2.43257445.1745783231.1647187435-1508998969.1646509159)
 
