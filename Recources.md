@@ -13,6 +13,10 @@
 
 ### Linters
 * [https://github.com/wesbos/eslint-config-wesbos](https://github.com/wesbos/eslint-config-wesbos)
+* [https://www.youtube.com/watch?v=lHAeK8t94as](https://www.youtube.com/watch?v=lHAeK8t94as)
+* [https://eslint.org](https://eslint.org)
+* [https://www.jslint.com](https://www.jslint.com)
+* [https://stylelint.io](https://stylelint.io)
 
 ### Deployment
 * [https://www.antagonist.nl](https://www.antagonist.nl)
