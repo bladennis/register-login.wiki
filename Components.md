@@ -67,9 +67,9 @@ form.addEventListener('submit', (e) => {
 })
 ```
 
-Nu ik dit heb zorg dat dit alleen gebeurd als er iets fout gaat. Ik maak een let aan die ik voor de errors nodig heb. Nu ga ik de regels bepalen en zeggen wat de feedback moet zijn. Ik maak een if aan, wat betekend als er iets fout gaat. In dit geval als de gebruiker geen email heeft ingevuld. Dan zeg ik welke tekst gestuurd moet worden.
+Nu ik dit heb zorg dat dit alleen gebeurd als er iets fout gaat. Ik maak een let aan die ik voor de errors nodig heb. Nu ga ik de regels bepalen en zeggen wat de feedback moet zijn. Ik maak een if aan, wat betekend als er iets fout gaat. In dit geval als de gebruiker geen niets heeft ingevuld. Dan zeg ik welke tekst gestuurd moet worden.
 
-Ook maar ik nog een if aan die ervoor moet zorgen dat de form alleen niet gesubmit wordt als er een fout is. Als er meer dan niets in messages zit, oftewel als een error is dan zorgt hij ervoor dat de form niet gesubmit mag worden. Ook zet hij de fout die in messages zit in de lege error tag. Hij voegt ook een komma toe zodat je niet 1 regel krijgt met meerdere fouten. Als meerdere if's een foutmelding sturen dan worden ze hierdoor gescheiden
+Ook maak ik nog een if aan die ervoor moet zorgen dat de form alleen niet gesubmit wordt als er een fout is. Als er meer dan niets in messages zit, oftewel als een error is dan zorgt hij ervoor dat de form niet gesubmit mag worden. Ook zet hij de fout die in messages zit in de lege error tag. Hij voegt ook een komma toe zodat je niet 1 regel krijgt met meerdere fouten. Stel dat meerdere if's een foutmelding sturen dan worden ze hierdoor gescheiden door de komma. 
  
 Voorbeeld.
 ```
@@ -86,10 +86,13 @@ form.addEventListener('submit', (e) => {
 });
 ```
 
-Ik vond het lastig wat voor api ik moest gaan gebruiken voor mijn feature. Uiteindelijk kwam ik op het idee op een api van het huidige weer te gaan gebruiken. Op de achtergrond heb ik een afbeelding met een gradient daarover, en het idee was om de gradient kleur te laten veranderen aan de hand van wat er in " weather > main" staat. Als er bijvoorbeeld sunny staat moet de achtergrond geler worden. Ik maak gebruik van de locatie Amsterdam, omdat te voorkomen dat mensen hun locatie hebben uitstaan. Het is niet helemaal gelukt, maar het is wel gelukt de api te maken en in de console de data te laten zien.
+De feedback die de gebruiker krijgt:
+* Als er niets is ingevuld
+* Als het te kort
+* Als het te lang is
+* Als bij het registreren niet 2 keer hetzelfde wachtwoord is ingevoerd
 
-de api:
-https://openweathermap.org/api
+Ik vond het lastig wat voor api ik moest gaan gebruiken voor mijn feature. Uiteindelijk kwam ik op het idee op een api van het huidige weer te gaan gebruiken. Op de achtergrond heb ik een afbeelding met een gradient daarover, en het idee was om de gradient kleur te laten veranderen aan de hand van wat er in " weather > main" staat. Als er bijvoorbeeld sunny staat moet de achtergrond geler worden. Ik maak gebruik van de locatie Amsterdam, omdat te voorkomen dat mensen hun locatie hebben uitstaan. Het is niet helemaal gelukt, maar het is wel gelukt de api te maken en in de console de data te laten zien.
 
 <img width="1552" alt="Schermafbeelding 2022-03-18 om 17 49 46" src="https://user-images.githubusercontent.com/94405795/159186183-ac8d3b81-cfb0-4092-9227-2a37dc08044e.png">
 
