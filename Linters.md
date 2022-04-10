@@ -4,7 +4,7 @@ ESLint is een populaire linter die ook een van de meeste downloads heeft. Je kan
 
 JsLint
 
-JsLint is minder populair dan ESlint. Het heeft niet veel configuratie, maar ziet er wel lastiger uit. Je kan veel eigen voorkeuren gebruiken wat voor mij nog niet nodig is. Ik ben nog erg nieuw en wil eerst kijken hoe het werkt voordat ik vanalles ga instellen.
+JsLint is minder populair dan ESlint. Het heeft niet veel configuratie, maar ziet er wel lastiger uit. Je kan veel eigen voorkeuren gebruiken wat voor mij nog niet nodig is. Ik ben nog erg nieuw en wil eerst kijken hoe het werkt voordat ik vanalles ga instellen. Ook leek hun site erg verouderd wat voor mij ookal een red flag is.
 
 Stylelint
 
