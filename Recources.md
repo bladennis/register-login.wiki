@@ -36,4 +36,4 @@
 ### Overig
 * [https://github.com/Steinberg99/post-mongodb-example](https://github.com/Steinberg99/post-mongodb-example)
 
-En natuurlijk de docenten, klasgenoten en studentassitenten ✊
+En natuurlijk de docenten, klasgenoten en studentassistenten ✊
