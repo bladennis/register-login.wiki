@@ -1,12 +1,22 @@
-##VS Studio code
+## VS Studio code
 
 Visual Studio Code is het programma dat ik begon te gebruiken toen ik begon te coderen tijdens de opleiding.
 
 Het heeft handige plug-ins waarmee je bijvoorbeeld code kan opschonen en dingen waarmee je kan instellen dat dat je code automatisch wordt afgemaakt. Het hebt heel veel verschillende extensies, plugins en andere dingen die je tijdens het coderen kunnen helpen. De interface van het programma is erg clean en makkelijk te gebruiken. Ook werkt het erg goed met git. 
 
-Dreamweaver
+## Dreamweaver
 
 Een oud klasgenoot van mijn vooropleiding maakte wel eens gebruik van Dreamweaver en ik heb toch al een dure Adobe licentie dus vind ik wel dat ik hier naar moet gaan kijken. Als je Adobe programma's gewend bent dan zitten er best wat herkenbare dingen in die het makkelijker maken. Zoals de cloudopslag die in elk Adobe programma zit. Je kan bijvoorbeeld in Illustrator snel een icoontje maken, vanuit het programma in de cloud zetten en makkelijk in Dreamweaver ophalen. Ze gebruiken ook visuele elementen om fouten eruit halen. 
+
+## Atom 
+
+Atom lijkt iets makkelijker dan Visual Studio Code wat handig kan zijn als je net gaat beginnen. Het is net als Atom een gratis programma en is erg populair onder developers. Het heeft wel veel minder extensies dat Visual Studio Code en dat is wel een groot nadeel. 
+
+## Conclusie
+
+Ik zag niet echt in waarom ik een andere editor zou kiezen, naar mijn idee lijkt wat ik nu gebruik al de beste optie. Dit omdat het gratis is en omdat er heel veel extensies zijn die ik misschien in de toekomst zou willen gaan gebruiken als wat meer ervaren ben. Dreamweaver is door dat het betaald is eigenlijk al afgevallen. Als je later developer bent vraag ik mij af of je dan wel een Adobe licentie nodig zal hebben, en dan kan je ook geen gebruik maken van Dreamweaver. En ik kan niet echt iets zien waardoor ik Dreamweaver eerder zou gebruiken als de editor die ik nu heb. 
+
+## Customizen
 
 Voordat we met dit blok begonnen gebruikte ik al de extensies live server en beautify. Ik heb Beautify weggehaalt, bij het kopje [linters](https://github.com/DennisHvA/Blok-tech/wiki/Linters) laat vertel ik wat ik daar nu voor gebruik.
 
