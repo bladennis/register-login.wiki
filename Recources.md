@@ -30,6 +30,7 @@
 * [https://handlebarsjs.com](https://handlebarsjs.com)
 * [https://ejs.co](https://ejs.co)
 * [https://pugjs.org/api/getting-started.html](https://pugjs.org/api/getting-started.html)
+* [https://blog.logrocket.com/top-express-js-template-engines-for-dynamic-html-pages/](https://blog.logrocket.com/top-express-js-template-engines-for-dynamic-html-pages/)
 
 ### Database
 * [https://docs.mongodb.com/?_ga=2.43257445.1745783231.1647187435-1508998969.1646509159](https://docs.mongodb.com/?_ga=2.43257445.1745783231.1647187435-1508998969.1646509159)
