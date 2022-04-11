@@ -2,6 +2,9 @@
 (naast de bronnen van de vakken)
 
 ### Text Editor
+* [https://www.adobe.com/nl/products/dreamweaver.html](https://www.adobe.com/nl/products/dreamweaver.html)
+* [https://code.visualstudio.com](https://code.visualstudio.com)
+* [https://atom.io](https://atom.io)
 * [https://marketplace.visualstudio.com/items?itemName=kamikillerto.vscode-colorize](https://marketplace.visualstudio.com/items?itemName=kamikillerto.vscode-colorize)
 * [https://marketplace.visualstudio.com/items?itemName=bierner.emojisense](https://marketplace.visualstudio.com/items?itemName=bierner.emojisense)
 * [https://medium.com/geekculture/fun-extensions-for-vs-code-7784adec6dad](https://medium.com/geekculture/fun-extensions-for-vs-code-7784adec6dad)
